@@ -1,0 +1,56 @@
+﻿@model IEnumerable<FluxoCaixa.Models.Fluxo>
+
+@{
+	ViewData["Title"] = "Index";
+}
+
+<div class="text-center mt-4 mb-4">
+	<h1 class="mb-3">Fluxo de Caixa</h1>
+
+	<a asp-action="Create" class="btn btn-secondary btn-sm">Criar um novo</a>
+</div>
+
+
+<table class="table">
+	<thead>
+		<tr>
+			<th>
+				@Html.DisplayNameFor(model => model.DataMovimentacao)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.ContaFinanceira)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.Conta)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.Usuario)
+			</th>
+			<th></th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var item in Model)
+		{
+			<tr>
+				<td>
+					@Html.DisplayFor(modelItem => item.DataMovimentacao)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.ContaFinanceira.Nome)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.Conta.Nome)
+				</td>
+				<td>
+					@Html.DisplayFor(modelItem => item.Usuario.Email)
+				</td>
+				<td>
+					<a asp-action="Edit" asp-route-id="@item.FluxoId">Edit</a> |
+					<a asp-action="Details" asp-route-id="@item.FluxoId">Details</a> |
+					<a asp-action="Delete" asp-route-id="@item.FluxoId">Delete</a>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>

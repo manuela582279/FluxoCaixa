@@ -1,0 +1,68 @@
+﻿@{
+	ViewData["Title"] = "Sobre Nós!";
+}
+
+<style>
+	.sobre-container {
+		max-width: 800px;
+		margin: 40px auto;
+		padding: 25px;
+		background: #f8f9fc;
+		border-radius: 12px;
+		box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+		color: #333;
+		font-family: "Segoe UI", sans-serif;
+		line-height: 1.7;
+	}
+
+		.sobre-container h1 {
+			color: black;
+			font-weight: 700;
+			margin-bottom: 20px;
+			text-align: center;
+		}
+
+		.sobre-container p {
+			font-size: 1.1rem;
+		}
+
+	.email-box {
+		margin-top: 20px;
+		padding: 15px;
+		background: #ECE3FF;
+		border-left: 4px solid #6D28D9;
+		border-radius: 6px;
+		font-weight: 600;
+	}
+
+		.email-box a {
+			color: #6D28D9;
+			text-decoration: none;
+			font-weight: 700;
+		}
+
+			.email-box a:hover {
+				text-decoration: underline;
+			}
+</style>
+
+<div class="sobre-container">
+	<h1>@ViewData["Title"]</h1>
+
+	<p>
+		Oi! 👋 Eu sou a <strong>Manuela Domingues</strong>, e desenvolvi este sistema de Fluxo de Caixa pensando
+		em pessoas que desejam ter mais organização, praticidade e tranquilidade ao cuidar das finanças.
+		Gosto de criar ferramentas simples, objetivas e seguras — feitas para realmente facilitar o dia a dia.
+
+		<br /><br />
+		A privacidade de quem usa o site é uma prioridade absoluta para mim. Todas as informações são tratadas
+		com respeito e sigilo, garantindo uma experiência leve, confiável e eficiente no controle financeiro.
+
+		<br /><br />
+		Se quiser conversar, sugerir melhorias ou relatar algo, estarei sempre à disposição 💛
+	</p>
+
+	<div class="email-box">
+		📧 Contato: <a href="mailto:seuemail@exemplo.com">seuemail@exemplo.com</a>
+	</div>
+</div>
